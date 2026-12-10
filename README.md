@@ -1,11 +1,14 @@
 # SpendWise by Soon90 — Official Releases
 
-**Privacy-first Expense Tracker & Budget Planner with 100% On-Device SMS & Notification Detection.**
+**Privacy-first Personal Finance & Expense Tracker with 100% On-Device SMS & Notification Detection.**
 
-- **Website:** [https://soon90.in](https://soon90.in)
-- **Privacy Policy:** [https://soon90.in/privacy](https://soon90.in/privacy)
-- **Support Email:** `pankaj@soon90.in`
-- **Package ID:** `com.spendwise.soon90`
+- 🌐 **Company Website:** [https://soon90.in](https://soon90.in)
+- 📦 **Product Page:** [https://soon90.in/products#spendwise](https://soon90.in/products#spendwise)
+- 💻 **SpendWise Web App:** [https://spendwise.soon90.in](https://spendwise.soon90.in)
+- 🔒 **Privacy Policy:** [https://soon90.in/privacy](https://soon90.in/privacy)
+- 📜 **Terms of Service:** [https://soon90.in/terms](https://soon90.in/terms)
+- 📩 **Support Email:** `connect@soon90.in`
+- 📦 **Package ID:** `com.spendwise.soon90`
 
 ---
 
@@ -23,3 +26,8 @@ Want automatic updates directly from Google Play Store?
 ### Privacy & Security
 - **100% On-Device Parsing:** Financial SMS and notification parsing happens strictly locally on your device. No raw SMS or personal messages ever leave your phone.
 - **Verified Signature:** Every APK release is signed by the official SOON90 production certificate.
+
+---
+
+### Connect with SOON90
+[Website](https://soon90.in) • [LinkedIn](https://www.linkedin.com/company/soon90) • [X (@Soon90in)](https://x.com/Soon90in) • [YouTube](https://www.youtube.com/@soon90-in) • [GitHub](https://github.com/Soon90-in)
